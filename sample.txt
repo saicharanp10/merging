@@ -1,1 +1,2 @@
 sample text from master
+file sample is mofified in master
